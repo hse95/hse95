@@ -26,4 +26,4 @@ Minor: Mathematics
 ## Links
 - Website: https://engineerplusai.com  
 - ORCID: https://orcid.org/0000-0002-3416-9264  
-- LinkedIn: https://linkedin.com/in/samsmith48
+- LinkedIn: https://linkedin.com/in/drsamsmith
