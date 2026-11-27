@@ -6,8 +6,9 @@ import urllib.request
 from datetime import datetime
 
 USER = "hse95"
-COUNT = 4
+COUNT = 3
 SKIP = {USER}  # the profile repo itself
+SKIP_IF_NAME_HAS = ("hypar",)  # keep older shell work off the profile
 FALLBACK = {  # used when a repo has no GitHub description
     "nodal": "Parametric modeling and structural FE analysis in the browser",
     "icalpad": "Free-form math worksheet with units, symbolic math, and plots",
@@ -18,7 +19,8 @@ req = urllib.request.Request(
     headers={"Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}", "Accept": "application/vnd.github+json"},
 )
 repos = json.load(urllib.request.urlopen(req))
-repos = [r for r in repos if not r["fork"] and not r["archived"] and not r["private"] and r["name"] not in SKIP]
+repos = [r for r in repos if not r["fork"] and not r["archived"] and not r["private"] and r["name"] not in SKIP
+         and not any(k in r["name"].lower() for k in SKIP_IF_NAME_HAS)]
 
 lines = []
 for r in repos[:COUNT]:

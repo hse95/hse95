@@ -26,10 +26,10 @@
 <text class="n" x="46" y="72">Sam Smith, Ph.D.</text>
 <text class="s" x="48" y="104">Assistant Professor of Civil Engineering · Kansas State University</text>
 <text class="s" x="48" y="124">Director, Structural Intelligence Lab</text>
-<text class="p p0" x="48" y="146" style="animation-delay:0s">Engineering-grounded AI for structures</text>
-<text class="p" x="48" y="146" style="animation-delay:3s">Mechanics · Machine Learning · Shells</text>
-<text class="p" x="48" y="146" style="animation-delay:6s">Wave–structure interaction &amp; coastal structures</text>
-<text class="p" x="48" y="146" style="animation-delay:9s">Open-source tools for engineers</text>
+<text class="p p0" x="48" y="146" style="animation-delay:0s">AI for resilient, trustworthy infrastructure</text>
+<text class="p" x="48" y="146" style="animation-delay:3s">Structural Engineering · Mechanics · Machine Learning</text>
+<text class="p" x="48" y="146" style="animation-delay:6s">Developing and critically evaluating AI in engineering</text>
+<text class="p" x="48" y="146" style="animation-delay:9s">Free, open-source tools for engineers</text>
 <!-- truss mark -->
 <path class="tr" d="M770 96 L870 96 L820 30 Z M770 96 L820 62 L870 96 M820 30 L820 62"/>
 <circle class="nd" cx="820" cy="62" r="3.5"/>
