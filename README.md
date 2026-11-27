@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Sam Smith, Ph.D. — Structural Intelligence Lab, Kansas State University">
+  <img src="assets/banner.svg" width="100%" alt="Sam Smith, Ph.D. — Structural Intelligence Lab, Kansas State University">
 </p>
 
 <p align="center">
