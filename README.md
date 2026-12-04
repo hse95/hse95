@@ -35,9 +35,9 @@ Free, open source, and they run in your browser. Nothing to install, no sign-in.
 ### Recently updated
 
 <!-- LATEST:START -->
+- [nodal-xr](https://github.com/hse95/nodal-xr) <sub>· Dec 2026</sub>
 - [nodal](https://github.com/hse95/nodal) — Parametric modeling and structural FE analysis in the browser <sub>· Dec 2026</sub>
 - [icalpad](https://github.com/hse95/icalpad) — Free-form math worksheet with units, symbolic math, and plots <sub>· Nov 2026</sub>
-- [ai-for-engineers-guide](https://github.com/hse95/ai-for-engineers-guide) — Companion code for "An Introductory Guide to Artificial Intelligence for Engineers" by Dr. Sam Smith <sub>· Mar 2026</sub>
 <!-- LATEST:END -->
 
 <sub>This list updates itself daily.</sub>
