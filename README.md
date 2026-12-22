@@ -35,9 +35,9 @@ Free, open source, and they run in your browser. Nothing to install, no sign-in.
 ### Recently updated
 
 <!-- LATEST:START -->
-- [icalpad](https://github.com/hse95/icalpad) — Free-form math worksheet with units, symbolic math, and plots <sub>· Dec 2026</sub>
 - [nodal](https://github.com/hse95/nodal) — Parametric modeling and structural FE analysis in the browser <sub>· Dec 2026</sub>
 - [cheap-contractor-vr](https://github.com/hse95/cheap-contractor-vr) — Draw a bridge on a budget, then drive the truck across it yourself. WebXR game for Meta Quest 3 and desktop. <sub>· Dec 2026</sub>
+- [openswap](https://github.com/hse95/openswap) <sub>· Dec 2026</sub>
 <!-- LATEST:END -->
 
 <sub>This list updates itself daily.</sub>
